@@ -1,3 +1,37 @@
+# iOS VN Direct — Cloudflare Workers v3 部署说明
+
+## 本版本修复
+
+本版本已修复首页访问时 `env.ASSETS` 为 `undefined` 导致的：
+
+`TypeError: Cannot read properties of undefined (reading 'fetch')`
+
+`wrangler.jsonc` 已包含 Workers Assets 配置，并保留 5 个真实 KV Namespace ID。
+
+## GitHub / Cloudflare 部署
+
+1. 用本 ZIP 的全部文件覆盖 GitHub 仓库。
+2. Commit + Push。
+3. Cloudflare Workers 的 Git 部署命令使用：
+
+```text
+npx wrangler deploy
+```
+
+4. 不要只复制 `src/worker.js` 到 Dashboard 编辑器；必须让 Wrangler 根据仓库中的 `wrangler.jsonc` 完整部署。
+5. 部署日志中应看到 Assets/static assets 上传，并应看到 `ASSETS` binding。
+6. KV bindings 应为 `USERS`、`SESSIONS`、`GAMES`、`SUBMISSIONS`、`RATE_LIMIT`。
+
+如果部署后仍然出现 `env.ASSETS` 缺失，请检查 Cloudflare 的该 Worker 是否确实是从这个 GitHub 仓库重新部署，而不是仍在运行旧版本。
+
+## KV Namespace
+
+- USERS: `2ffda9da5a35470089aef83664ebfda3`
+- SESSIONS: `bca14b317932412fbe85aca29a5c9998`
+- GAMES: `59e418ca80fa48c093f974b1012afb35`
+- SUBMISSIONS: `2af68790222c4385a1810034fd099694`
+- RATE_LIMIT: `43268ec4740d494c92be24f77fb3c700`
+
 # iOS VN Direct — Cloudflare Workers + KV
 
 一个淡黑 / 淡灰、iOS 深色模式质感的视觉小说直装站。前端使用原生 HTML/CSS/JavaScript，后端使用 Cloudflare Workers，数据使用 KV。无需 Node 依赖即可理解和维护。

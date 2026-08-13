@@ -205,8 +205,25 @@ async function handleApi(request, env, assets) {
 }
 export default {
   async fetch(request, env, ctx) {
-    const url=new URL(request.url);
-    if(url.pathname.startsWith("/api/")) return handleApi(request,env,env.ASSETS);
+    const url = new URL(request.url);
+
+    if (url.pathname.startsWith("/api/")) {
+      return handleApi(request, env, env.ASSETS);
+    }
+
+    // Static assets are served by the Cloudflare Workers Assets binding.
+    // Keep a clear response if the binding is missing instead of throwing
+    // "Cannot read properties of undefined (reading 'fetch')".
+    if (!env.ASSETS || typeof env.ASSETS.fetch !== "function") {
+      return new Response(
+        "ASSETS binding is missing. Redeploy this Worker from the repository so wrangler.jsonc can create the Assets binding.",
+        {
+          status: 500,
+          headers: { "content-type": "text/plain; charset=UTF-8" }
+        }
+      );
+    }
+
     return env.ASSETS.fetch(request);
   }
 };
