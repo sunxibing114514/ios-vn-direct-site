@@ -1,9 +1,0 @@
-Cloudflare KV bindings configured for this build:
-
-USERS=2ffda9da5a35470089aef83664ebfda3
-SESSIONS=bca14b317932412fbe85aca29a5c9998
-GAMES=59e418ca80fa48c093f974b1012afb35
-SUBMISSIONS=2af68790222c4385a1810034fd099694
-RATE_LIMIT=43268ec4740d494c92be24f77fb3c700
-
-These are Namespace IDs, not passwords or API tokens.

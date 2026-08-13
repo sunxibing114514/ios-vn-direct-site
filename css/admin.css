@@ -1,0 +1,444 @@
+/* 管理后台样式 */
+.admin-body {
+  min-height: 100vh;
+}
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.admin-login-card {
+  width: min(400px, 100%);
+  padding: 36px 32px 28px;
+}
+
+.admin-app {
+  display: flex;
+  min-height: 100vh;
+  padding: 20px;
+  gap: 20px;
+}
+
+.admin-side {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 22px 14px;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 20px;
+  height: calc(100vh - 40px);
+}
+
+.admin-brand {
+  font-size: 17px;
+  font-weight: 700;
+  padding: 6px 12px 18px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.admin-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.admin-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 13px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-1);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all var(--ease);
+  text-align: left;
+}
+
+.admin-nav-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.admin-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-0);
+}
+
+.admin-nav-btn.active {
+  background: rgba(77, 163, 255, 0.14);
+  border-color: rgba(77, 163, 255, 0.4);
+  color: var(--accent);
+}
+
+.badge {
+  margin-left: auto;
+  background: var(--danger);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+.admin-side-foot {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.admin-head h2 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* 投稿列表 */
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.submission-card {
+  background: var(--card);
+  -webkit-backdrop-filter: blur(20px) saturate(1.3);
+  backdrop-filter: blur(20px) saturate(1.3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 20px 22px;
+}
+
+.submission-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.submission-name {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.submission-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status-tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+}
+
+.status-pending {
+  color: var(--warning);
+  background: rgba(255, 180, 84, 0.12);
+  border-color: rgba(255, 180, 84, 0.4);
+}
+
+.status-approved {
+  color: var(--success);
+  background: rgba(76, 217, 160, 0.12);
+  border-color: rgba(76, 217, 160, 0.4);
+}
+
+.status-rejected {
+  color: var(--danger);
+  background: rgba(255, 107, 107, 0.12);
+  border-color: rgba(255, 107, 107, 0.4);
+}
+
+.submission-info {
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.submission-info b {
+  color: var(--text-1);
+}
+
+.submission-desc {
+  margin-top: 10px;
+  color: var(--text-2);
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--border-strong);
+}
+
+.submission-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+/* 游戏管理网格 */
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.admin-game-card {
+  background: var(--card);
+  -webkit-backdrop-filter: blur(20px) saturate(1.3);
+  backdrop-filter: blur(20px) saturate(1.3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+}
+
+.admin-game-cover {
+  width: 68px;
+  height: 90px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: var(--bg-3);
+  flex-shrink: 0;
+}
+
+.admin-game-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-game-name {
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-game-meta {
+  font-size: 12px;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-game-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+/* 用户表格 */
+.table-wrap {
+  overflow-x: auto;
+  padding: 6px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.admin-table th {
+  color: var(--text-2);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.user-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.user-status.active {
+  color: var(--success);
+  background: rgba(76, 217, 160, 0.12);
+}
+
+.user-status.disabled {
+  color: var(--danger);
+  background: rgba(255, 107, 107, 0.12);
+}
+
+/* 统计卡片 */
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  padding: 22px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: var(--text-2);
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* 编辑弹窗 */
+.modal-wide {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* Toast（复用前台样式，定位到后台容器） */
+#adminToastWrap {
+  position: fixed;
+  left: 50%;
+  bottom: 34px;
+  transform: translateX(-50%);
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+  width: min(420px, 92vw);
+}
+
+#adminToastWrap .toast {
+  padding: 12px 22px;
+  border-radius: 14px;
+  background: rgba(34, 34, 44, 0.92);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+  border: 1px solid var(--border-strong);
+  color: var(--text-0);
+  font-size: 14px;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.5);
+  animation: toastIn 0.28s ease both;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+#adminToastWrap .toast svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+#adminToastWrap .toast-success { border-color: rgba(76, 217, 160, 0.45); }
+#adminToastWrap .toast-success svg { color: var(--success); }
+#adminToastWrap .toast-error { border-color: rgba(255, 107, 107, 0.45); }
+#adminToastWrap .toast-error svg { color: var(--danger); }
+#adminToastWrap .toast-info svg { color: var(--accent); }
+
+/* 响应式 */
+@media (max-width: 900px) {
+  .admin-app {
+    flex-direction: column;
+    padding: 14px;
+  }
+
+  .admin-side {
+    width: 100%;
+    height: auto;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .admin-brand {
+    border-bottom: none;
+    padding: 6px 12px;
+    margin-bottom: 0;
+  }
+
+  .admin-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: initial;
+  }
+
+  .admin-nav-btn {
+    width: auto;
+    padding: 10px 12px;
+  }
+
+  .admin-side-foot {
+    border-top: none;
+    padding: 0;
+    margin-left: auto;
+  }
+
+  .stat-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .field-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
