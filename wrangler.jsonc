@@ -9,11 +9,11 @@
     "not_found_handling": "single-page-application"
   },
   "kv_namespaces": [
-    { "binding": "USERS", "id": "REPLACE_USERS_KV_ID" },
-    { "binding": "SESSIONS", "id": "REPLACE_SESSIONS_KV_ID" },
-    { "binding": "GAMES", "id": "REPLACE_GAMES_KV_ID" },
-    { "binding": "SUBMISSIONS", "id": "REPLACE_SUBMISSIONS_KV_ID" },
-    { "binding": "RATE_LIMIT", "id": "REPLACE_RATE_LIMIT_KV_ID" }
+    { "binding": "USERS", "id": "2ffda9da5a35470089aef83664ebfda3" },
+    { "binding": "SESSIONS", "id": "bca14b317932412fbe85aca29a5c9998" },
+    { "binding": "GAMES", "id": "59e418ca80fa48c093f974b1012afb35" },
+    { "binding": "SUBMISSIONS", "id": "2af68790222c4385a1810034fd099694" },
+    { "binding": "RATE_LIMIT", "id": "43268ec4740d494c92be24f77fb3c700" }
   ],
   "vars": {
     "SITE_NAME": "iOS VN Direct",
