@@ -1,0 +1,13 @@
+[
+  {
+    "id": "demo-001",
+    "name": "示例视觉小说",
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85",
+    "producer": "Demo Studio",
+    "author": "示例移植作者",
+    "zzauthor": "示例直装作者",
+    "download": "https://example.com/download",
+    "password": "demo123",
+    "description": "这是一个用于展示卡片、搜索、下载和提取码复制功能的示例条目。部署后可在管理后台删除或编辑。"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ios-vn-direct-site",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-13",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "kv_namespaces": [
+    { "binding": "USERS", "id": "REPLACE_USERS_KV_ID" },
+    { "binding": "SESSIONS", "id": "REPLACE_SESSIONS_KV_ID" },
+    { "binding": "GAMES", "id": "REPLACE_GAMES_KV_ID" },
+    { "binding": "SUBMISSIONS", "id": "REPLACE_SUBMISSIONS_KV_ID" },
+    { "binding": "RATE_LIMIT", "id": "REPLACE_RATE_LIMIT_KV_ID" }
+  ],
+  "vars": {
+    "SITE_NAME": "iOS VN Direct",
+    "UMAMI_SCRIPT_URL": "",
+    "UMAMI_WEBSITE_ID": ""
+  }
+}

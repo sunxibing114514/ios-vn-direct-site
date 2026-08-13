@@ -1,0 +1,9 @@
+{
+  "name": "ios-vn-direct-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "纯前端 iOS 视觉小说直装站，Cloudflare Workers + KV。",
+  "scripts": {
+    "check": "node --check src/worker.js"
+  }
+}
