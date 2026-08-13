@@ -1,6 +1,0 @@
-/api/games*
-  Cache-Control: public, max-age=60
-/api/auth/*
-  Cache-Control: no-store
-/api/admin/*
-  Cache-Control: no-store

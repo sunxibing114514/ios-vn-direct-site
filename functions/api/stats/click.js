@@ -1,0 +1,1 @@
+import {json} from "../../_util.js";export async function onRequestPost({request,env}){let b=await request.json().catch(()=>({}));if(b.id)await env.RATE_LIMIT.put("click:"+b.id+":"+Date.now(),JSON.stringify({id:b.id,t:Date.now()}),{expirationTtl:86400});return json({ok:true})}

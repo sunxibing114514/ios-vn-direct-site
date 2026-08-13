@@ -1,0 +1,1 @@
+import {json} from "../_util.js";export async function onRequestGet({env}){let idx=JSON.parse(await env.GAMES.get("games:index")||"[]"),games=[];for(let i=0;i<idx.length;i++){let g=await env.GAMES.get("game:"+idx[i]);if(g)games.push(JSON.parse(g))}return json({games})}

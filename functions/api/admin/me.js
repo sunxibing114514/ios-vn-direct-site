@@ -1,0 +1,1 @@
+import {json,getAdminSession} from "../../_util.js";export async function onRequestGet({request,env}){let s=await getAdminSession(env,request);if(!s)return json({error:"unauthorized"},401);return json({ok:true})}
